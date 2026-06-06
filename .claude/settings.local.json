@@ -1,0 +1,13 @@
+{
+  "permissions": {
+    "allow": [
+      "Read(//c/Users/20239/Desktop/**)",
+      "Bash(mkdir -p \"/c/Users/20239/Desktop/stm32_HAl/LCD/Drivers/BSP/LCD\" \"/c/Users/20239/Desktop/stm32_HAl/LCD/Drivers/BSP/LED\" \"/c/Users/20239/Desktop/stm32_HAl/LCD/Drivers/SYSTEM/sys\" \"/c/Users/20239/Desktop/stm32_HAl/LCD/Drivers/SYSTEM/delay\" \"/c/Users/20239/Desktop/stm32_HAl/LCD/Drivers/SYSTEM/usart\")",
+      "Bash(cp \"/c/Users/20239/Desktop/实验11 TFTLCD（MCU屏）实验/Drivers/BSP/LCD/lcdfont.h\" \"/c/Users/20239/Desktop/stm32_HAl/LCD/Drivers/BSP/LCD/lcdfont.h\")"
+    ],
+    "additionalDirectories": [
+      "C:\\Users\\20239\\Desktop\\stm32_HAl\\LCD\\Drivers\\BSP",
+      "C:\\Users\\20239\\Desktop\\实验11 TFTLCD（MCU屏）实验\\Drivers\\BSP\\LCD"
+    ]
+  }
+}

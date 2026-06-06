@@ -1,0 +1,29 @@
+<h2>页面切换效果</h2>
+<p class="subtitle">240×320 软件渲染, FSMC并口LCD, 刷新率约10-20fps</p>
+
+<div class="options">
+  <div class="option" data-choice="a" onclick="toggleSelect(this)">
+    <div class="letter">A</div>
+    <div class="content">
+      <h3>即时切换 + 页面指示点</h3>
+      <p>左右滑 → 瞬间切页, 底部3个小圆点高亮当前页。无过渡动画, 响应最快。</p>
+      <p class="label">推荐。电阻屏滑动识别本身有延迟, 动画会更卡</p>
+    </div>
+  </div>
+  <div class="option" data-choice="b" onclick="toggleSelect(this)">
+    <div class="letter">B</div>
+    <div class="content">
+      <h3>简单水平平移</h3>
+      <p>左右滑 → 当前页移出屏幕, 新页移入。约300ms完。</p>
+      <p class="label">约需0.5-1秒完成, 在FSMC上可能掉帧</p>
+    </div>
+  </div>
+  <div class="option" data-choice="c" onclick="toggleSelect(this)">
+    <div class="letter">C</div>
+    <div class="content">
+      <h3>淡入淡出</h3>
+      <p>旧页变暗→新页渐亮。用清屏颜色渐变模拟。</p>
+      <p class="label">比平移快, 视觉效果好, 实现也简单</p>
+    </div>
+  </div>
+</div>
